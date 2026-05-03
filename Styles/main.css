@@ -1,0 +1,14 @@
+.Header{
+    background-image: -moz-linear-gradient();
+    color: blueviolet;
+}
+.Paragraph{
+   background-color: cyan;
+   text-align: justify;
+   padding: 12px;
+   font-family: Arial, Helvetica, sans-serif;
+   border: blue;
+   border-radius: 2px;
+   border-style: groove;
+   box-shadow: 5px 5px 5px blue;
+}
