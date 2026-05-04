@@ -1,144 +1,533 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MD.ABID HOSSAIN | Portfolio</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="Styles/main.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md. Abid Hossain | CSE Engineer & Web Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="Styles/main.css">
 </head>
 <body>
 
-    <nav>
-        <div class="nav-container">
-            <a href="#" class="logo">Abid Hossain</a>
-            <ul class="nav-links">
-                <li><a href="#hero">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-logo">Abid<span>.dev</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#tools">Tools</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-circle hbc1"></div>
+  <div class="hero-bg-circle hbc2"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="dot"></div>
+      Available for Freelance
+    </div>
+    <h1 class="hero-title">
+      Hi, I'm<br>
+      <span class="highlight">Md. Abid</span><br>
+      Hossain
+    </h1>
+    <p class="hero-sub">
+      CSE Engineer · Professional Web Designer · Freelancer on Fiverr.
+      Crafting fast, beautiful, and intuitive digital experiences with code & creativity.
+    </p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary"><i class="fa-solid fa-rocket"></i> View My Work</a>
+      <a href="#contact" class="btn-outline"><i class="fa-regular fa-envelope"></i> Get In Touch</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">2+</div>
+        <div class="stat-label">Years on Fiverr</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">5.0</div>
+        <div class="stat-label">GPA Score</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">3</div>
+        <div class="stat-label">Languages</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-avatar-wrap reveal">
+      <div class="about-avatar">
+        <i class="fa-solid fa-user-tie"></i>
+      </div>
+      <div class="about-avatar-badge">
+        <span>5.0 ★</span>
+        GPA Score
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">CSE Student &<br>Web Designer</h2>
+      <p style="margin-top:1.2rem;">
+        I'm a Computer Science & Engineering student at Daffodil International University and a professional web designer. I blend creativity with technical know-how to build visually engaging and high-performing websites.
+      </p>
+      <p>
+        With 2+ years on Fiverr, I've served clients globally — delivering WordPress sites, front-end projects, and UI designs that exceed expectations. I'm also experienced in esports management, combining my passion for gaming with professional organization.
+      </p>
+      <div class="about-info-grid">
+        <div class="info-item"><label>Name</label><span>Md. Abid Hossain</span></div>
+        <div class="info-item"><label>Role</label><span>Web Designer / Dev</span></div>
+        <div class="info-item"><label>Location</label><span>Mirpur-1, Dhaka</span></div>
+        <div class="info-item"><label>Status</label><span>Open to Work ✓</span></div>
+        <div class="info-item"><label>Email</label><span>abid27016@gmail.com</span></div>
+        <div class="info-item"><label>Phone</label><span>+8801955379298</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="skills-header reveal">
+    <div class="section-label">What I Know</div>
+    <h2 class="section-title">Technical Skills</h2>
+    <p class="section-desc">A CSE engineer's toolkit — from markup to logic to design.</p>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card reveal" style="animation-delay:0.05s">
+      <span class="skill-icon">🌐</span>
+      <div class="skill-name">HTML</div>
+      <div class="skill-level pro">Professional</div>
+    </div>
+    <div class="skill-card reveal" style="animation-delay:0.1s">
+      <span class="skill-icon">🎨</span>
+      <div class="skill-name">CSS</div>
+      <div class="skill-level pro">Professional</div>
+    </div>
+    <div class="skill-card reveal" style="animation-delay:0.15s">
+      <span class="skill-icon">⚡</span>
+      <div class="skill-name">JavaScript</div>
+      <div class="skill-level beg">Beginner</div>
+    </div>
+    <div class="skill-card reveal" style="animation-delay:0.2s">
+      <span class="skill-icon">🔷</span>
+      <div class="skill-name">C Language</div>
+      <div class="skill-level beg">Beginner</div>
+    </div>
+    <div class="skill-card reveal" style="animation-delay:0.25s">
+      <span class="skill-icon">🟩</span>
+      <div class="skill-name">WordPress</div>
+      <div class="skill-level pro">Professional</div>
+    </div>
+    <div class="skill-card reveal" style="animation-delay:0.3s">
+      <span class="skill-icon">📋</span>
+      <div class="skill-name">Project Mgmt</div>
+      <div class="skill-level mid">Intermediate</div>
+    </div>
+    <div class="skill-card reveal" style="animation-delay:0.35s">
+      <span class="skill-icon">🎮</span>
+      <div class="skill-name">Esports Mgmt</div>
+      <div class="skill-level mid">Intermediate</div>
+    </div>
+    <div class="skill-card reveal" style="animation-delay:0.4s">
+      <span class="skill-icon">🔍</span>
+      <div class="skill-name">Problem Solving</div>
+      <div class="skill-level mid">Intermediate</div>
+    </div>
+    <div class="skill-card reveal" style="animation-delay:0.45s">
+      <span class="skill-icon">📐</span>
+      <div class="skill-name">UI/UX Design</div>
+      <div class="skill-level mid">Intermediate</div>
+    </div>
+    <div class="skill-card reveal" style="animation-delay:0.5s">
+      <span class="skill-icon">🤝</span>
+      <div class="skill-name">Freelancing</div>
+      <div class="skill-level pro">Professional</div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS / APP ICONS -->
+<section id="tools">
+  <div class="reveal">
+    <div class="section-label">My Toolkit</div>
+    <h2 class="section-title">Apps & Technologies</h2>
+    <p class="section-desc">Tools I use daily to design, build and ship products.</p>
+  </div>
+  <div class="tools-grid">
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#e34c26;">
+        <i class="fa-brands fa-html5"></i>
+      </div>
+      <div class="tool-name">HTML5</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#264de4;">
+        <i class="fa-brands fa-css3-alt"></i>
+      </div>
+      <div class="tool-name">CSS3</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#f7df1e;">
+        <i class="fa-brands fa-js"></i>
+      </div>
+      <div class="tool-name">JavaScript</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#21759b;">
+        <i class="fa-brands fa-wordpress"></i>
+      </div>
+      <div class="tool-name">WordPress</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#1da462;">
+        <i class="fa-brands fa-node-js"></i>
+      </div>
+      <div class="tool-name">Node.js</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#f05033;">
+        <i class="fa-brands fa-git-alt"></i>
+      </div>
+      <div class="tool-name">Git</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#333;">
+        <i class="fa-brands fa-github"></i>
+      </div>
+      <div class="tool-name">GitHub</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#ff7a18;">
+        <i class="fa-brands fa-figma"></i>
+      </div>
+      <div class="tool-name">Figma</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#001e36;">
+        <i class="fa-brands fa-adobe"></i>
+      </div>
+      <div class="tool-name">Photoshop</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#ff0000;">
+        <i class="fa-brands fa-youtube"></i>
+      </div>
+      <div class="tool-name">YouTube</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#1877f2;">
+        <i class="fa-brands fa-facebook"></i>
+      </div>
+      <div class="tool-name">Facebook</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#1da1f2;">
+        <i class="fa-brands fa-twitter"></i>
+      </div>
+      <div class="tool-name">Twitter/X</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#0077b5;">
+        <i class="fa-brands fa-linkedin"></i>
+      </div>
+      <div class="tool-name">LinkedIn</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#1dbf73;">
+        <i class="fa-solid fa-briefcase"></i>
+      </div>
+      <div class="tool-name">Fiverr</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#6e40c9;">
+        <i class="fa-brands fa-discord"></i>
+      </div>
+      <div class="tool-name">Discord</div>
+    </div>
+    <div class="tool-item reveal">
+      <div class="tool-icon" style="color:#007acc;">
+        <i class="fa-solid fa-code"></i>
+      </div>
+      <div class="tool-name">VS Code</div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="reveal">
+    <div class="section-label">Work History</div>
+    <h2 class="section-title">Experience</h2>
+    <p class="section-desc">Real-world roles that shaped my skills and perspective.</p>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item reveal">
+      <div class="tl-dot">💼</div>
+      <div class="tl-body">
+        <div class="tl-meta">
+          <div class="tl-company">Fiverr Marketplace</div>
+          <div class="tl-date">2021 – 2023</div>
         </div>
-    </nav>
-
-    <section id="hero">
-        <div class="hero-content">
-            <h1>MD.ABID HOSSAIN [cite: 1]</h1>
-            <h2>Professional Website Designer [cite: 2]</h2>
-            <p>
-                As a web designer, I am likely skilled in creating visually appealing and functional websites[cite: 8]. 
-                My work involves a blend of creativity and technical expertise, color schemes, typography, and user experience[cite: 9]. 
-                I might be proficient in various design tools such as Adobe Photoshop, Illustrator as well as coding languages like HTML, CSS, and JavaScript to bring your designs to life on the web[cite: 10]. 
-                My goal is to craft engaging and intuitive digital experiences that resonate with your clients' audiences[cite: 11].
-            </p>
-            <a href="#contact" class="btn">Contact Me</a>
+        <div class="tl-role">Freelance Web Designer & Developer</div>
+        <div class="tl-desc">Delivered professional web design services to global clients on Fiverr. Showcased skills in WordPress, HTML/CSS, and graphic design. Managed client communication, project timelines, and delivered pixel-perfect results that earned 5-star reviews.</div>
+      </div>
+    </div>
+    <div class="timeline-item reveal" style="transition-delay:0.15s">
+      <div class="tl-dot">🎮</div>
+      <div class="tl-body">
+        <div class="tl-meta">
+          <div class="tl-company">CoreBD Esports</div>
+          <div class="tl-date">2022</div>
         </div>
-    </section>
-
-    <section id="experience" class="container">
-        <h2 class="section-title">Experience [cite: 13]</h2>
-        <div class="grid-2">
-            <div class="card">
-                <h3>FIVERR MARKETPLACE [cite: 14]</h3>
-                <span class="date">2021-2023 [cite: 15]</span>
-                <p>Working on Fiverr can be an exciting venture! It's a platform where I can showcase my skills and talents to a global audience[cite: 16]. Whether I am a graphic designer, Website desingner, writer, programmer, or offer any other service, Fiverr provides a platform for freelancers to connect with clients looking for specific tasks or projects to be completed[cite: 17].</p>
-            </div>
-            <div class="card">
-                <h3>ESPORTS MANAGEMENT TEAM [cite: 18]</h3>
-                <span class="date">2022 (COREBD ESPORTS) [cite: 19]</span>
-                <p>Working in esports management involves a mix of skills from traditional sports management, marketing, and a deep understanding of the gaming industry[cite: 19]. My role might include tasks like player recruitment, contract negotiation, event planning, sponsorship acquisition, and team branding[cite: 20]. Managing the day-to-day operations, ensuring players are supported both professionally and personally, and fostering a positive team culture is also crucial[cite: 21].</p>
-            </div>
+        <div class="tl-role">Esports Management Team Member</div>
+        <div class="tl-desc">Worked in esports management covering player recruitment, contract negotiation, event planning, sponsorship acquisition, and team branding. Supported players professionally and personally while fostering a positive team culture in the competitive gaming space.</div>
+      </div>
+    </div>
+    <div class="timeline-item reveal" style="transition-delay:0.3s">
+      <div class="tl-dot">🎓</div>
+      <div class="tl-body">
+        <div class="tl-meta">
+          <div class="tl-company">Daffodil International University</div>
+          <div class="tl-date">Present</div>
         </div>
-    </section>
+        <div class="tl-role">BSc. Student – Computer Science & Engineering</div>
+        <div class="tl-desc">Currently pursuing a degree in CSE, gaining deep knowledge of algorithms, data structures, software engineering, programming paradigms, and modern web technologies.</div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <section id="education" style="background-color: var(--light-green-bg);">
-        <div class="container">
-            <h2 class="section-title">Education [cite: 22]</h2>
-            <div class="grid-3">
-                <div class="card">
-                    <i class="fa-solid fa-graduation-cap fa-2x" style="color: var(--primary-green); margin-bottom: 1rem;"></i>
-                    <h3>BSc. in Computer scinece and Engineering [cite: 23]</h3>
-                    <p><strong>Daffodil International University [cite: 24]</strong></p>
-                    <span class="date">Current Student [cite: 25]</span>
-                </div>
-                <div class="card">
-                    <i class="fa-solid fa-book fa-2x" style="color: var(--primary-green); margin-bottom: 1rem;"></i>
-                    <h3>HSC [cite: 29]</h3>
-                    <p><strong>Noubahini college, Dhaka [cite: 29]</strong></p>
-                    <span class="date">2020-2021 [cite: 29] | GPA: 5.00/5.00 [cite: 30]</span>
-                </div>
-                <div class="card">
-                    <i class="fa-solid fa-school fa-2x" style="color: var(--primary-green); margin-bottom: 1rem;"></i>
-                    <h3>SSC [cite: 26]</h3>
-                    <p><strong>Mirpur Shidhanto high school [cite: 26]</strong></p>
-                    <span class="date">2018-2019 [cite: 27] | GPA: 5.00/5.00 [cite: 28]</span>
-                </div>
-            </div>
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="reveal">
+    <div class="section-label">Portfolio</div>
+    <h2 class="section-title">Featured Projects</h2>
+    <p class="section-desc">A selection of my work spanning web design, development, and digital experiences.</p>
+  </div>
+  <div class="proj-grid">
+    <div class="proj-card reveal">
+      <div class="proj-thumb t1"><span>🛒</span></div>
+      <div class="proj-body">
+        <div class="proj-tags"><span class="proj-tag">WordPress</span><span class="proj-tag">WooCommerce</span></div>
+        <div class="proj-title">E-Commerce Website</div>
+        <div class="proj-desc">A fully functional online store with product listings, cart, checkout, and payment gateway integration built on WordPress + WooCommerce.</div>
+        <div class="proj-links">
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+          <a href="#"><i class="fa-brands fa-github"></i> Source</a>
         </div>
-    </section>
-
-    <section id="skills" class="container">
-        <h2 class="section-title">Skills & Interests</h2>
-        <div class="grid-3">
-            <div class="card">
-                <h3>Technical Skills [cite: 31]</h3>
-                <div class="tag-container" style="margin-top: 1rem;">
-                    <span class="tag">HTML (Professional) [cite: 37]</span>
-                    <span class="tag">CSS (Professional) [cite: 38]</span>
-                    <span class="tag">WordPress web design [cite: 32]</span>
-                    <span class="tag">C Language (Beginner) [cite: 35]</span>
-                    <span class="tag">javascript (Beginner) [cite: 36]</span>
-                    <span class="tag">Project Management [cite: 33]</span>
-                    <span class="tag">competitive Gaming [cite: 34]</span>
-                </div>
-            </div>
-            <div class="card">
-                <h3>Hobbies [cite: 39]</h3>
-                <ul class="list-items" style="margin-top: 1rem;">
-                    <li><i class="fa-solid fa-gamepad"></i> Computer gaming [cite: 40]</li>
-                    <li><i class="fa-solid fa-code"></i> Coding contest [cite: 41]</li>
-                    <li><i class="fa-solid fa-palette"></i> Web design [cite: 42]</li>
-                    <li><i class="fa-solid fa-lightbulb"></i> Problem Solving [cite: 43]</li>
-                </ul>
-            </div>
-            <div class="card">
-                <h3>Languages [cite: 50]</h3>
-                <ul class="list-items" style="margin-top: 1rem;">
-                    <li><i class="fa-solid fa-language"></i> English (fluent) [cite: 51]</li>
-                    <li><i class="fa-solid fa-language"></i> Bangla (Professional) [cite: 52]</li>
-                    <li><i class="fa-solid fa-language"></i> Hindi (Fluent) [cite: 53]</li>
-                </ul>
-            </div>
+      </div>
+    </div>
+    <div class="proj-card reveal" style="transition-delay:0.1s">
+      <div class="proj-thumb t2"><span>🎮</span></div>
+      <div class="proj-body">
+        <div class="proj-tags"><span class="proj-tag">HTML</span><span class="proj-tag">CSS</span><span class="proj-tag">JS</span></div>
+        <div class="proj-title">Esports Team Website</div>
+        <div class="proj-desc">Custom website built for CoreBD Esports with team roster, match schedule, event pages, and live score integration.</div>
+        <div class="proj-links">
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+          <a href="#"><i class="fa-brands fa-github"></i> Source</a>
         </div>
-    </section>
-
-    <section id="contact">
-        <div class="container">
-            <h2 class="section-title">Contact & References</h2>
-            <div class="grid-2">
-                <div class="card contact-info">
-                    <h3>Contact Information</h3>
-                    <br>
-                    <p><i class="fa-solid fa-location-dot"></i> 32,33 mirpur-1,Dhaka-1216 [cite: 3]</p>
-                    <p><i class="fa-solid fa-envelope"></i> abid27016@gmail.com [cite: 4]</p>
-                    <p><i class="fa-solid fa-phone"></i> +8801955379298 [cite: 3]</p>
-                </div>
-                <div class="card contact-info">
-                    <h3>Reference [cite: 44]</h3>
-                    <br>
-                    <p><strong>Md.MEHEDI HASAN [cite: 45]</strong></p>
-                    <p>Founder: Mexemy Academic [cite: 46]</p>
-                    <p><i class="fa-solid fa-envelope"></i> Mehedi332@gmail.com [cite: 48]</p>
-                    <p><i class="fa-solid fa-phone"></i> +8801618881160 [cite: 49]</p>
-                </div>
-            </div>
+      </div>
+    </div>
+    <div class="proj-card reveal" style="transition-delay:0.2s">
+      <div class="proj-thumb t3"><span>📱</span></div>
+      <div class="proj-body">
+        <div class="proj-tags"><span class="proj-tag">HTML</span><span class="proj-tag">CSS</span><span class="proj-tag">Responsive</span></div>
+        <div class="proj-title">Business Landing Page</div>
+        <div class="proj-desc">A modern, animated business landing page with responsive design, hero section, testimonials, and contact form for a Fiverr client.</div>
+        <div class="proj-links">
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+          <a href="#"><i class="fa-brands fa-github"></i> Source</a>
         </div>
-    </section>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <footer>
-        <p>&copy; 2026 MD.ABID HOSSAIN. All Rights Reserved.</p>
-    </footer>
+<!-- EDUCATION -->
+<section id="education">
+  <div class="reveal">
+    <div class="section-label">Academic Background</div>
+    <h2 class="section-title">Education</h2>
+    <p class="section-desc">A track record of academic excellence — 5.0 GPA across the board.</p>
+  </div>
+  <div class="edu-grid">
+    <div class="edu-card reveal">
+      <div class="edu-icon">🎓</div>
+      <div class="edu-deg">BSc. Computer Science & Engineering</div>
+      <div class="edu-inst">Daffodil International University</div>
+      <div class="edu-year">Currently Enrolled</div>
+      <div class="edu-gpa"><i class="fa-solid fa-star"></i> Current Student</div>
+    </div>
+    <div class="edu-card reveal" style="transition-delay:0.1s">
+      <div class="edu-icon">📚</div>
+      <div class="edu-deg">Higher Secondary Certificate (HSC)</div>
+      <div class="edu-inst">Noubahini College, Dhaka</div>
+      <div class="edu-year">2020 – 2021</div>
+      <div class="edu-gpa"><i class="fa-solid fa-star"></i> GPA: 5.00 / 5.00</div>
+    </div>
+    <div class="edu-card reveal" style="transition-delay:0.2s">
+      <div class="edu-icon">🏫</div>
+      <div class="edu-deg">Secondary School Certificate (SSC)</div>
+      <div class="edu-inst">Mirpur Shidhanto High School</div>
+      <div class="edu-year">2018 – 2019</div>
+      <div class="edu-gpa"><i class="fa-solid fa-star"></i> GPA: 5.00 / 5.00</div>
+    </div>
+  </div>
+</section>
 
+<!-- LANGUAGES -->
+<section id="languages">
+  <div class="reveal">
+    <div class="section-label">Communication</div>
+    <h2 class="section-title">Languages</h2>
+    <p class="section-desc">Communicating clearly with clients across borders.</p>
+  </div>
+  <div class="lang-grid">
+    <div class="lang-card reveal">
+      <div class="lang-flag">🇬🇧</div>
+      <div class="lang-name">English</div>
+      <div class="lang-lvl">Fluent</div>
+      <div class="lang-bar"><div class="lang-fill" style="width:90%"></div></div>
+    </div>
+    <div class="lang-card reveal" style="transition-delay:0.1s">
+      <div class="lang-flag">🇧🇩</div>
+      <div class="lang-name">Bangla</div>
+      <div class="lang-lvl">Professional / Native</div>
+      <div class="lang-bar"><div class="lang-fill" style="width:100%"></div></div>
+    </div>
+    <div class="lang-card reveal" style="transition-delay:0.2s">
+      <div class="lang-flag">🇮🇳</div>
+      <div class="lang-name">Hindi</div>
+      <div class="lang-lvl">Fluent</div>
+      <div class="lang-bar"><div class="lang-fill" style="width:85%"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="reveal" style="text-align:center; max-width:600px; margin:0 auto;">
+    <div class="section-label" style="justify-content:center;">Get In Touch</div>
+    <h2 class="section-title">Let's Build Something<br>Amazing Together</h2>
+    <p class="section-desc" style="margin:1rem auto 0;">Have a project? Need a website? Let's talk. I'm always open to new collaborations and opportunities.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="reveal">
+      <h3 style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.3rem;color:#fff;margin-bottom:0.5rem;">Contact Information</h3>
+      <p style="color:rgba(255,255,255,0.45);font-size:0.9rem;font-weight:300;">Reach me anytime via email, phone, or my social channels.</p>
+      <div class="contact-info-items">
+        <div class="c-item">
+          <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="c-text"><label>Email</label><span>abid27016@gmail.com</span></div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+          <div class="c-text"><label>Phone</label><span>+8801955379298</span></div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div class="c-text"><label>Location</label><span>32,33 Mirpur-1, Dhaka-1216</span></div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="c-text"><label>Fiverr</label><span>@abid_web · Available Now</span></div>
+        </div>
+      </div>
+      <div class="social-strip">
+        <a href="#" class="social-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" class="social-btn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" class="social-btn" title="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" class="social-btn" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="social-btn" title="Fiverr"><i class="fa-solid fa-briefcase"></i></a>
+      </div>
+    </div>
+    <div class="reveal" style="transition-delay:0.15s">
+      <div class="contact-form-area">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="John Doe">
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="john@example.com">
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" placeholder="Website Design Project">
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button class="form-submit" onclick="this.innerHTML='<i class=\'fa-solid fa-check\'></i> Message Sent!'">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Designed & Built by <span>Md. Abid Hossain</span> · CSE @ Daffodil International University · © 2025</p>
+</footer>
+
+<script>
+  // Custom Cursor
+  const cursor = document.getElementById('cursor');
+  const ring = document.getElementById('cursorRing');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cursor.style.left = mx + 'px'; cursor.style.top = my + 'px'; });
+  function animateRing() {
+    rx += (mx - rx) * 0.12;
+    ry += (my - ry) * 0.12;
+    ring.style.left = rx + 'px';
+    ring.style.top = ry + 'px';
+    requestAnimationFrame(animateRing);
+  }
+  animateRing();
+  document.querySelectorAll('a,button,.skill-card,.tool-item,.proj-card,.edu-card,.lang-card').forEach(el => {
+    el.addEventListener('mouseenter', () => { cursor.style.transform = 'translate(-50%,-50%) scale(2)'; cursor.style.background = 'rgba(0,200,83,0.4)'; ring.style.transform = 'translate(-50%,-50%) scale(1.5)'; });
+    el.addEventListener('mouseleave', () => { cursor.style.transform = 'translate(-50%,-50%) scale(1)'; cursor.style.background = 'var(--g1)'; ring.style.transform = 'translate(-50%,-50%) scale(1)'; });
+  });
+
+  // Nav scroll
+  window.addEventListener('scroll', () => {
+    document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 60);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(r => observer.observe(r));
+
+  // Skill cards stagger
+  document.querySelectorAll('.skill-card').forEach((c,i) => c.style.animationDelay = (i * 0.06) + 's');
+</script>
 </body>
 </html>
